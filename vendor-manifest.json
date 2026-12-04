@@ -1,0 +1,84 @@
+{
+  "repository": "original pseudo-labeler",
+  "commit": "60e0834ad679663f0da23a69878a0be41c45ba50",
+  "files": [
+    {
+      "source": "dav2/metric_depth/dataset/transform.py",
+      "destination": "src/indus_pseudo_labeler/vendor/dataset/transform.py",
+      "sha256": "684a884faf897d0be24b18fb215140d0226dd62b8b27cb8aab740f9066715965",
+      "git_blob": "41fd0dc9b270081b1c7bdfe3434777e4170ca4a3"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/dinov2.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/dinov2.py",
+      "sha256": "0ceeaecd4e8026f8218694014642515fb7a0943c1833b75edc91ae7a79ac9690",
+      "git_blob": "ec4499a18330523aa3564b16be70e813de000c94"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/dinov2_layers/__init__.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/dinov2_layers/__init__.py",
+      "sha256": "e3c28c7b775165b6844000eb69f44d104d6c3803ac7da5d59f6ac3ecfb46d9d8",
+      "git_blob": "8120f4bc83066cb3f825ce32daa3b437f88486f1"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/dinov2_layers/attention.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/dinov2_layers/attention.py",
+      "sha256": "0d2410ce8b8b4499a6b0cdab939ae2bceab8971efd8660d999b0f3088f28cbf7",
+      "git_blob": "815a2bf53dbec496f6a184ed7d03bcecb7124262"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/dinov2_layers/block.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/dinov2_layers/block.py",
+      "sha256": "093266ea08084c7cce7b8ddd779ecfaaa13055735faa8a7d68b5924f385b395b",
+      "git_blob": "25488f57cc0ad3c692f86b62555f6668e2a66db1"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/dinov2_layers/drop_path.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/dinov2_layers/drop_path.py",
+      "sha256": "949100aac4d9c19c9d65319dbd362886c5d46a72d7586ba4fd500e9f1d51570c",
+      "git_blob": "af05625984dd14682cc96a63bf0c97bab1f123b1"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/dinov2_layers/layer_scale.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/dinov2_layers/layer_scale.py",
+      "sha256": "356817b5d1390737128cbcc03a5333fd3060b73beae478772282ccb851d0ef85",
+      "git_blob": "ca5daa52bd81d3581adeb2198ea5b7dba2a3aea1"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/dinov2_layers/mlp.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/dinov2_layers/mlp.py",
+      "sha256": "c18c5b3f021408597a473bb710070ec3fb3b39f5a2e42e88ae83ced425a608b5",
+      "git_blob": "5e4b315f972f9a9f54aef1e4ef4e81b52976f018"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/dinov2_layers/patch_embed.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/dinov2_layers/patch_embed.py",
+      "sha256": "b3f82e19926c9cfb63f10136aca5e8a723bde1ad62dae1d04f90d405f9439baf",
+      "git_blob": "574abe41175568d700a389b8b96d1ba554914779"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/dinov2_layers/swiglu_ffn.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/dinov2_layers/swiglu_ffn.py",
+      "sha256": "df81d9901240214edc1831ce1b77558dcd6227b29a2f000fc5f546df55d2d09a",
+      "git_blob": "b3324b266fb0a50ccf8c3a0ede2ae10ac4dfa03e"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/dpt.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/dpt.py",
+      "sha256": "1243533191f0a948781704764fb103a8e37fb6c568ee38f015ba503fb050096d",
+      "git_blob": "9ada9f9cc2b741d7718f61fce306338dc2e606aa"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/util/blocks.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/util/blocks.py",
+      "sha256": "351aa24b8af4bef923ebe3bed5e5e8503b08e39bf06ee045d6444a485a2036a8",
+      "git_blob": "382ea183a40264056142afffc201c992a2b01d37"
+    },
+    {
+      "source": "dav2/metric_depth/depth_anything_v2/util/transform.py",
+      "destination": "src/indus_pseudo_labeler/vendor/depth_anything_v2/util/transform.py",
+      "sha256": "a97df1dbb687457a40c387fdc3482edee7ddc5c142c7d2735ca6235a8ae2885f",
+      "git_blob": "b14aacd44ea086b01725a9ca68bb49eadcf37d73"
+    }
+  ]
+}

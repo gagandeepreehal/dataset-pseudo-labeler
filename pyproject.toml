@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataset-pseudo-labeler"
+version = "0.1.0"
+description = "Model-agnostic pseudo-labeling harness for images, video and dataset metadata"
+requires-python = ">=3.11"
+license = "MIT AND Apache-2.0"
+license-files = ["LICENSE", "licenses/*.txt", "THIRD_PARTY_NOTICES.md"]
+dependencies = ["numpy>=1.24,<3", "Pillow>=10", "opencv-python-headless>=4.8"]
+
+[project.optional-dependencies]
+depth = ["torch>=2.2", "torchvision>=0.17", "huggingface-hub>=0.24,<1"]
+research = ["dataset-pseudo-labeler[depth]", "transformers>=4.44,<5", "safetensors>=0.4"]
+test = ["pytest>=8", "build>=1"]
+
+[project.scripts]
+pseudo-label = "indus_pseudo_labeler.cli:main"
+indus-label = "indus_pseudo_labeler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

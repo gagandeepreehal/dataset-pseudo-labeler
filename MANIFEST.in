@@ -1,0 +1,3 @@
+include LICENSE README.md THIRD_PARTY_NOTICES.md vendor-manifest.json
+recursive-include licenses *.txt
+recursive-include docs *.md
